@@ -1,0 +1,13 @@
+.btn-blue {
+	background-color; #DE1A58;
+	padding: 15px 30px;
+	border-radius: 50px;
+	color: #FAACBF;
+	font-weight: bold;
+	text-decoration: none;
+	display: inline-block;
+	transition: background 0.3;
+	font-size: 16px;
+	border: none;
+
+}
